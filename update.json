@@ -1,10 +1,10 @@
 {
   "version": "26.1201.2241",
-  "apk": "https://aka.doubaocdn.com/s/7ARbqHiodX",
+  "apk": "https://aka.doubaocdn.com/s/MuPQDuWnT7",
   "apk_mirrors": [
     "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1201.2241.apk"
   ],
-  "size": 14675064,
+  "size": 6331662,
   "notes": "打卡提醒闹钟改为「每次触发即重排三个时段的检查闹钟」，修复只有早上提醒、中午和下午漏执行的问题\n· 新增每日 00:05 兜底重排循环闹钟，即使某天漏触发也能在次日零点自动补齐\n· 其余功能与上一版一致",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
