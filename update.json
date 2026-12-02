@@ -1,10 +1,7 @@
 {
-  "version": "26.1202.1954",
-  "apk": "https://aka.doubaocdn.com/s/BldRukB3vg",
-  "apk_mirrors": [
-    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1202.1954.apk"
-  ],
-  "size": 6315334,
-  "notes": "· 移除「智能联动」（通知监听触发签到）功能：后台通知监听服务、通知使用权申请、设置页对应卡片及相关代码一并删除\n· 首页「自动签到」改用日历+对勾图标；「下次签到」前的时钟图标去掉，文字与下方「下次打卡提醒」保持同一缩进\n· 首页「下次签到」「下次打卡提醒」字号统一为 18sp，与「自动签到」等卡片标题一致；「30分钟前后随机签到」提示改为 13sp 次要灰，与卡片副标题一致",
+  "version": "26.1202.2136",
+  "apk": "https://aka.doubaocdn.com/s/HxJpFteXtF",
+  "size": 14650558,
+  "notes": "· 修复「正在下载」进度弹窗近乎透明的问题：背景模糊改为引用计数，前一个更新弹窗关闭时的异步回调不再把刚打开的下载弹窗底噪模糊关掉，下载弹窗恢复与其它弹窗统一的半透明毛玻璃效果",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
