@@ -1,6 +1,9 @@
 {
   "version": "26.1202.1954",
   "apk": "https://aka.doubaocdn.com/s/Z3UckTnSuR",
+  "apk_mirrors": [
+    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1202.1954.apk"
+  ],
   "size": 14646462,
   "notes": "· 移除「智能联动」（通知监听触发签到）功能：后台通知监听服务、通知使用权申请、设置页对应卡片及相关代码一并删除\n· 首页「自动签到」改用日历+对勾图标；「下次签到」前的时钟图标去掉，文字与下方「下次打卡提醒」保持同一缩进\n· 首页「下次签到」「下次打卡提醒」字号统一为 18sp，与「自动签到」等卡片标题一致；「30分钟前后随机签到」提示改为 13sp 次要灰，与卡片副标题一致",
   "page": "https://github.com/apollowxb/BydSignIn"
