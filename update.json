@@ -1,10 +1,7 @@
 {
-  "version": "26.1201.2241",
-  "apk": "https://aka.doubaocdn.com/s/MuPQDuWnT7",
-  "apk_mirrors": [
-    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1201.2241.apk"
-  ],
-  "size": 6331662,
-  "notes": "打卡提醒闹钟改为「每次触发即重排三个时段的检查闹钟」，修复只有早上提醒、中午和下午漏执行的问题\n· 新增每日 00:05 兜底重排循环闹钟，即使某天漏触发也能在次日零点自动补齐\n· 其余功能与上一版一致",
+  "version": "26.1202.1954",
+  "apk": "https://aka.doubaocdn.com/s/Z3UckTnSuR",
+  "size": 14646462,
+  "notes": "· 移除「智能联动」（通知监听触发签到）功能：后台通知监听服务、通知使用权申请、设置页对应卡片及相关代码一并删除\n· 首页「自动签到」改用日历+对勾图标；「下次签到」前的时钟图标去掉，文字与下方「下次打卡提醒」保持同一缩进\n· 首页「下次签到」「下次打卡提醒」字号统一为 18sp，与「自动签到」等卡片标题一致；「30分钟前后随机签到」提示改为 13sp 次要灰，与卡片副标题一致",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
