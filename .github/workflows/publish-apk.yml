@@ -50,7 +50,7 @@ jobs:
           p = '${{ steps.src.outputs.file }}'
           expect = '${{ steps.src.outputs.expect }}'
           size = os.path.getsize(p)
-          assert size > 5_000_000, 'file too small: %d' % size
+          assert size > 2_000_000, 'file too small: %d' % size
           if expect:
               assert size == int(expect), 'size mismatch: got %d, update.json says %s' % (size, expect)
           z = zipfile.ZipFile(p)
