@@ -1,7 +1,9 @@
 {
   "version": "26.1203.2013",
   "apk": "https://aka.doubaocdn.com/s/uNCzSmm91h",
-  "apk_mirrors": [],
+  "apk_mirrors": [
+    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1203.2013.apk"
+  ],
   "size": 6307142,
   "notes": "· 精简设置页：移除「执行参数」标题与重置按钮、失败重试次数、解锁等待超时三项，随机签到窗口保留",
   "page": "https://github.com/apollowxb/BydSignIn"
