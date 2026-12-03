@@ -1,10 +1,8 @@
 {
-  "version": "26.1203.1849",
-  "apk": "https://aka.doubaocdn.com/s/3wonQ0N5d0",
-  "apk_mirrors": [
-    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1203.1849.apk"
-  ],
-  "size": 6315334,
-  "notes": "· 改用 R8 发布构建并加固，安装包体积从约 13.9MB 降到约 6.0MB（功能与上一版一致，含「正在下载」弹窗毛玻璃修复）",
+  "version": "26.1203.2013",
+  "apk": "https://aka.doubaocdn.com/s/uNCzSmm91h",
+  "apk_mirrors": [],
+  "size": 6307142,
+  "notes": "· 精简设置页：移除「执行参数」标题与重置按钮、失败重试次数、解锁等待超时三项，随机签到窗口保留",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
