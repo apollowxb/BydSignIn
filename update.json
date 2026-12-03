@@ -1,10 +1,7 @@
 {
-  "version": "26.1202.2136",
-  "apk": "https://aka.doubaocdn.com/s/2aiffn1WWw",
-  "apk_mirrors": [
-    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1202.2136.apk"
-  ],
-  "size": 4430677,
-  "notes": "· 修复「正在下载」进度弹窗近乎透明的问题：背景模糊改为引用计数，前一个更新弹窗关闭时的异步回调不再把刚打开的下载弹窗底噪模糊关掉，下载弹窗恢复与其它弹窗统一的半透明毛玻璃效果",
+  "version": "26.1203.1849",
+  "apk": "https://aka.doubaocdn.com/s/3wonQ0N5d0",
+  "size": 6315334,
+  "notes": "· 改用 R8 发布构建并加固，安装包体积从约 13.9MB 降到约 6.0MB（功能与上一版一致，含「正在下载」弹窗毛玻璃修复）",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
