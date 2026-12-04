@@ -1,10 +1,8 @@
 {
-  "version": "26.1203.2013",
-  "apk": "https://aka.doubaocdn.com/s/uNCzSmm91h",
-  "apk_mirrors": [
-    "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1203.2013.apk"
-  ],
-  "size": 6307142,
-  "notes": "· 精简设置页：移除「执行参数」标题与重置按钮、失败重试次数、解锁等待超时三项，随机签到窗口保留",
+  "version": "26.1204.1857",
+  "apk": "https://aka.doubaocdn.com/s/3eYWIU7BJ7",
+  "apk_mirrors": [],
+  "size": 6311238,
+  "notes": "· 签到失败时补落盘诊断：记录无障碍服务是否在线、前台包名、窗口节点摘要，便于定位失败原因\n· 修复失败提示「已尝试 N 次」少算 1 次的问题",
   "page": "https://github.com/apollowxb/BydSignIn"
 }
