@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-10",
+  "note": "历史版本索引（newest-first）。App 设置页「历史版本」读取本文件，展示最近 5 个可安装的历史版本与更新日志。新增版本时在此数组头部插入一条。",
+  "versions": [
+    {
+      "version": "26.1204.1857",
+      "date": "2026-12-04",
+      "apk": "https://aka.doubaocdn.com/s/3eYWIU7BJ7",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1204.1857.apk"
+      ],
+      "size": 6311238,
+      "notes": "· 签到失败时补落盘诊断：记录无障碍服务是否在线、前台包名、窗口节点摘要，便于定位失败原因\n· 修复失败提示「已尝试 N 次」少算 1 次的问题"
+    },
+    {
+      "version": "26.1203.2013",
+      "date": "2026-12-03",
+      "apk": "https://aka.doubaocdn.com/s/uNCzSmm91h",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1203.2013.apk"
+      ],
+      "size": 6307142,
+      "notes": "· 精简设置页：移除「执行参数」标题与重置按钮、失败重试次数、解锁等待超时三项，随机签到窗口保留"
+    },
+    {
+      "version": "26.1203.1849",
+      "date": "2026-12-03",
+      "apk": "https://aka.doubaocdn.com/s/3wonQ0N5d0",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1203.1849.apk"
+      ],
+      "size": 6315334,
+      "notes": "· 改用 R8 发布构建并加固，安装包体积从约 13.9MB 降到约 6.0MB（功能与上一版一致，含「正在下载」弹窗毛玻璃修复）"
+    },
+    {
+      "version": "26.1202.2136",
+      "date": "2026-12-02",
+      "apk": "https://aka.doubaocdn.com/s/2aiffn1WWw",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1202.2136.apk"
+      ],
+      "size": 4430677,
+      "notes": "· 修复「正在下载」进度弹窗近乎透明的问题：背景模糊改为引用计数，前一个更新弹窗关闭时的异步回调不再把刚打开的下载弹窗底噪模糊关掉，下载弹窗恢复与其它弹窗统一的半透明毛玻璃效果"
+    },
+    {
+      "version": "26.1202.1954",
+      "date": "2026-12-02",
+      "apk": "https://aka.doubaocdn.com/s/BldRukB3vg",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1202.1954.apk"
+      ],
+      "size": 6315334,
+      "notes": "· 移除「智能联动」（通知监听触发签到）功能：后台通知监听服务、通知使用权申请、设置页对应卡片及相关代码一并删除\n· 首页「自动签到」改用日历+对勾图标；「下次签到」前的时钟图标去掉，文字与下方「下次打卡提醒」保持同一缩进\n· 首页「下次签到」「下次打卡提醒」字号统一为 18sp，与「自动签到」等卡片标题一致；「30分钟前后随机签到」提示改为 13sp 次要灰，与卡片副标题一致"
+    },
+    {
+      "version": "26.1201.2241",
+      "date": "2026-12-01",
+      "apk": "https://aka.doubaocdn.com/s/MuPQDuWnT7",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1201.2241.apk"
+      ],
+      "size": 6331662,
+      "notes": "· 打卡提醒闹钟改为「每次触发即重排三个时段的检查闹钟」，修复只有早上提醒、中午和下午漏执行的问题\n· 新增每日 00:05 兜底重排循环闹钟，即使某天漏触发也能在次日零点自动补齐\n· 其余功能与上一版一致"
+    },
+    {
+      "version": "26.1117.2257",
+      "date": "2026-11-17",
+      "apk": "https://aka.doubaocdn.com/s/tVDFnOASjO",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1117.2257.apk"
+      ],
+      "size": 6302990,
+      "notes": "· 设置页「检查更新」卡片遇到新版本时直接显示「发现新版本 X」\n· 自动检测到新版本后，进入设置页不再显示「当前版本 X（检测到新版本 Y）」，改为单独一行「发现新版本 Y」\n· 手动点「检查」发现新版本时，与自动检测保持同一文案\n· 没有新版本时仍显示「当前版本 X」，点击检查确实已是最新时会显示「当前版本 X · 已是最新」"
+    },
+    {
+      "version": "26.1117.2219",
+      "date": "2026-11-17",
+      "apk": "https://aka.doubaocdn.com/s/MVbJdsqhCB",
+      "apk_mirrors": [
+        "https://raw.githubusercontent.com/apollowxb/BydSignIn/main/apk/BydSignIn-26.1117.2219.apk"
+      ],
+      "size": 14675064,
+      "notes": "· 更新提醒不再反复打扰，只提醒一次\n· 检测到新版本时仍按原逻辑弹窗一次；用户没点「立即更新」后，同一版本不再弹窗，检查更新照常在后台执行\n· 设置页「检查更新」卡片在「当前版本」后追加「（检测到新版本 X）」，X 始终显示 GitHub 上的最新版本号\n· 升级到该版本后自动恢复弹窗提醒"
+    }
+  ]
+}
